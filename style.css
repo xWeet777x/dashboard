@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0E0E11;
+  color: #FFFFFF;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 72px;
+  background: #121318;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.logo {
+  font-size: 24px;
+  margin-bottom: 32px;
+  color: #FF7A00;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: #A1A1AA;
+  font-size: 20px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.nav-btn.active,
+.nav-btn:hover {
+  color: #FF7A00;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+  height: 64px;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0E0E11;
+}
+
+.topbar h1 {
+  font-size: 22px;
+}
+
+.topbar .right {
+  display: flex;
+  gap: 24px;
+  color: #A1A1AA;
+}
+
+/* Grid */
+.grid {
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+}
+
+/* Cards */
+.card {
+  background: #17181C;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+.card h2 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #A1A1AA;
+}
+
+/* Sizes */
+.small { grid-column: span 3; }
+.medium { grid-column: span 6; }
+.large { grid-column: span 12; }
+
+/* TV Mode */
+@media (min-width: 1600px) {
+  body {
+    font-size: 18px;
+  }
+  .small { grid-column: span 4; }
+  .medium { grid-column: span 6; }
+}
