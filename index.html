@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard Pessoal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">⬢</div>
+    <nav>
+      <button class="nav-btn active">🏠</button>
+      <button class="nav-btn">📅</button>
+      <button class="nav-btn">🎬</button>
+      <button class="nav-btn">📺</button>
+      <button class="nav-btn">🎧</button>
+      <button class="nav-btn">📷</button>
+      <button class="nav-btn">💡</button>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="left">
+        <h1>Home</h1>
+      </div>
+      <div class="right">
+        <div class="weather">🌙 21°C</div>
+        <div class="time" id="time"></div>
+      </div>
+    </header>
+
+    <!-- Grid -->
+    <section class="grid">
+
+      <div class="card large">
+        <h2>Agenda & Lembretes</h2>
+        <p>Hoje: Reunião às 15h</p>
+        <p>Amanhã: Assistir episódio novo</p>
+      </div>
+
+      <div class="card medium">
+        <h2>Agora na TV</h2>
+        <p>Discovery • Largados e Pelados</p>
+      </div>
+
+      <div class="card medium">
+        <h2>Continuar Assistindo</h2>
+        <p>YouTube • Último vídeo</p>
+        <p>Netflix • Série pausada</p>
+      </div>
+
+      <div class="card small">
+        <h2>Spotify</h2>
+        <p>Tocando agora</p>
+      </div>
+
+      <div class="card small">
+        <h2>Clima</h2>
+        <p>Valência • 21°C</p>
+      </div>
+
+      <div class="card large">
+        <h2>Câmeras</h2>
+        <p>Quarto • Online</p>
+        <p>Sala • Offline</p>
+      </div>
+
+    </section>
+  </main>
+
+</div>
+
+<script>
+  function updateTime() {
+    const now = new Date();
+    document.getElementById("time").innerText =
+      now.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  }
+  setInterval(updateTime, 1000);
+  updateTime();
+</script>
+
+</body>
+</html>
